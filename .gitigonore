@@ -1,0 +1,13 @@
+# Entorno virtual (es muy pesado y se reconstruye con requirements.txt)
+venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Carpeta de configuración de Visual Studio Code (si la usas)
+.vscode/
+
+# Otros
+*.log
+.env
